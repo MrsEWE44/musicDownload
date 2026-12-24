@@ -25,6 +25,12 @@
 基于 [musicdl](https://github.com/CharlesPikachu/musicdl) 项目做的，基于 [musicdlgui.py](https://github.com/CharlesPikachu/musicdl/blob/master/examples/musicdlgui/musicdlgui.py) 文件修改的，然后用豆包Ai优化了一下界面和功能。
 
 
+### 浅色界面可读性修复
+
+“单源获取数量”“保存目录”“下载范围”标签及搜索模式、下载范围下拉列表中的选项现在使用深色文字，避免系统深色主题导致白底白字。
+
+本次修复由 OpenAI 的编程助手 Codex 在 Codex 环境中完成。用户提供的模型配置为 GPT 6.3 Astra（low 档）。
+
 ### 软件截图:
 
 <table align="center" border="0" cellpadding="10">

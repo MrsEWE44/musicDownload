@@ -505,6 +505,7 @@ class MusicDownloader(QMainWindow):
         # 样式表太长省略部分重复内容，保留核心
         return """
         #CentralWidget { background-color: #f3f4f6; }
+        #CentralWidget QLabel { color: #1f2937; }
         QGroupBox { font-size: 11pt; font-weight: bold; color: #1f2937; background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 8px; margin-top: 12px; padding-top: 14px; padding-bottom: 6px; }
         QGroupBox::title { subcontrol-origin: margin; left: 12px; padding: 0 6px; color: #0078d4; }
         QCheckBox { padding: 2px; color: #4b5563; }
@@ -513,7 +514,7 @@ class MusicDownloader(QMainWindow):
         QLineEdit:focus, ModernComboBox:focus, ModernSpinBox:focus { border: 1px solid #0078d4; }
         ModernComboBox::drop-down { width: 24px; border: none; background: transparent; }
         ModernComboBox::down-arrow { image: none; }
-        ModernComboBox QAbstractItemView { border: 1px solid #d1d5db; border-radius: 6px; background-color: #ffffff; selection-background-color: #e0f2fe; selection-color: #0369a1; outline: none; padding: 2px; }
+        ModernComboBox QAbstractItemView { color: #1f2937; border: 1px solid #d1d5db; border-radius: 6px; background-color: #ffffff; selection-background-color: #e0f2fe; selection-color: #0369a1; outline: none; padding: 2px; }
         ModernComboBox QAbstractItemView::item { min-height: 28px; border-radius: 4px; padding-left: 6px; }
         ModernSpinBox { padding-right: 22px; }
         ModernSpinBox::up-button, ModernSpinBox::down-button { subcontrol-origin: border; width: 20px; border-left: 1px solid transparent; background: transparent; }

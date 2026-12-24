@@ -23,6 +23,12 @@ Enables music search and downloading from major streaming platforms—including 
 
 Based on the [musicdl](https://github.com/CharlesPikachu/musicdl) project, modified from the [musicdlgui.py](https://github.com/CharlesPikachu/musicdl/blob/master/examples/musicdlgui/musicdlgui.py) file, and then optimized the interface and functionality using AI tools.
 
+### Light theme readability fix
+
+The per-source result limit, save folder, and download scope labels now use dark text, as do the options in the search mode and download scope menus. This keeps them readable when the system uses a dark theme.
+
+OpenAI’s coding assistant Codex made this fix in the Codex environment. The user reported the model configuration as GPT 6.3 Astra (low effort).
+
 ### Screenshots:
 
 <table align="center" border="0" cellpadding="10">
